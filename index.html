@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#7e2a1c" />
+    <title>Merry Christmas, for you</title>
+    <link rel="icon" href="images/wreath.png" />
+    <meta
+      name="description"
+      content="An animated Christmas greeting with a 3D tree and three surprise gifts."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <canvas id="snow" aria-hidden="true"></canvas>
+    <div id="hang" aria-hidden="true"></div>
+
+    <main>
+      <img class="logo" src="images/wreath.png" alt="My logo" onerror="this.remove()" />
+      <h1>Merry Christmas!</h1>
+      <p>I have a little surprise for you.</p>
+
+      <div class="drop">
+        <svg class="chute" viewBox="0 0 200 120" aria-hidden="true">
+          <path
+            d="M10 55L100 118M55 50L100 118M145 50L100 118M190 55L100 118"
+            stroke="#fdf8ee"
+            fill="none"
+          />
+          <path
+            d="M10 55C15-15 185-15 190 55Q167 38 145 50Q122 35 100 50Q78 35 55 50Q33 38 10 55Z"
+            fill="#c92a3a"
+          />
+          <path
+            d="M55 50C60 15 80 3 100 3S140 15 145 50Q122 35 100 50Q78 35 55 50Z"
+            fill="#fdf8ee"
+          />
+        </svg>
+        <canvas
+          class="tree"
+          id="tree3d"
+          width="600"
+          height="690"
+          role="img"
+          aria-label="Rotating 3D Christmas tree. Drag to turn it."
+        ></canvas>
+      </div>
+
+      <button id="go" type="button">Tap here!</button>
+
+      <section class="gifts" aria-label="Christmas gifts">
+        <button class="gift" style="--c: #23804f" type="button">
+          <span class="box"></span>Gift 1
+        </button>
+        <button class="gift" style="--c: #2f7fd1" type="button">
+          <span class="box"></span>Gift 2
+        </button>
+        <button class="gift" style="--c: #8b4fc4" type="button">
+          <span class="box"></span>Gift 3
+        </button>
+      </section>
+    </main>
+
+    <dialog aria-label="Your Christmas surprise">
+      <div id="content"></div>
+      <button class="btn" id="close" type="button">Back</button>
+    </dialog>
+  </body>
+</html>
