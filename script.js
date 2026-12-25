@@ -1,7 +1,7 @@
 // Photos
 const PHOTOS = ["images/cutie.jpg"];
 // Text shown under the photo
-const CAPTIONS = ["Favorite smile", "You look so cute here!", "Maybe gift 1 is for me 😝"];
+const CAPTIONS = ["Favorite smile", "You look so cute here!", "Maybe Gift 1 is for me😝"];
 // My song
 
 const SONG = "music/song.mp4";
